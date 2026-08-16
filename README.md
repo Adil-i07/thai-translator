@@ -1,4 +1,7 @@
 <meta name="google-site-verification" content="4v4lHIqqX5PVCBApjN97Nx2bJQQ1GmC764bjHbtkiNk" />
+
+---
+
 # ⇄ Thai Translator v1.25
 > สคริปต์โปรแกรมแปลภาษาความเร็วสูงสำหรับ Terminal บน macOS
 

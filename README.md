@@ -7,7 +7,7 @@
 
 ดาวน์โหลดไฟล์ทั้ง 3 ไฟล์ (`open_translator.sh`, `install.sh`, `thai_translator.py`) แล้วนำไปไว้ในโฟลเดอร์ **`~/Downloads`**:
 
-* **ช่องทางที่ 1 (แนะนำ):** ดาวน์โหลดผ่านเว็บ [https://thai-t.wasmer.app/](https://thai-t.wasmer.app/)
+* **ช่องทางที่ 1 (แนะนำ):** ดาวน์โหลดผ่านเว็บ [thai-t.wasmer.app](https://thai-t.wasmer.app/)
 * **ช่องทางที่ 2:** ดาวน์โหลดไฟล์จาก [Releases](https://github.com/Adil-i07/thai-translator/releases/tag/v1.25) หรือหน้า Repository นี้โดยตรงลงโฟลเดอร์ `~/Downloads`
 
 ---

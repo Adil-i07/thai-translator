@@ -22,7 +22,7 @@ cd ~/Downloads
 bash install.sh
 ```
 
-> 💡 **วิธีเริ่มใช้งาน:** เมื่อติดตั้งเสร็จแล้ว พิมพ์คำสั่ง `th` ใน Terminal แล้วกด Enter ได้ทันที
+> 💡 **วิธีเริ่มใช้งาน:** เมื่อติดตั้งเสร็จแล้ว พิมพ์คำสั่ง ```th``` ใน Terminal แล้วกด Enter ได้ทันที
 
 ---
 
@@ -40,9 +40,9 @@ bash install.sh
    * **Shell:** `/bin/bash`
    * **Pass Input:** `as arguments`
    * **Script Input Box:**
-     ***bash
+     ```bash
      bash "$HOME/.thai-translator/open_translator.sh"
-     ***
+     ```
 3. กดไอคอน **ℹ️ (Info)** → ติ๊กถูก **"Use as Quick Action"** แล้วกำหนดคีย์ลัดตามต้องการ (เช่น `⌘` + `⇧` + `T`)
 
 </details>
